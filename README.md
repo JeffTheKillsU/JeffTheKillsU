@@ -24,7 +24,7 @@ $\color{#800F0F}\text{Check my Strawpage b4 Interacting!}$
 
 <summary>$\color{#800F0F}\text{About}$</summary>
 
-$\color{#800F0F}\text{Jeff Fictionkin!}$
+$\color{#800F0F}\text{Jeff Fictionkin! Unfortunately, I'm not Double friendly.}$
 
 [Checkout My Nini!](https://github.com/NinaTheKiIIer)
 
