@@ -28,6 +28,8 @@ $\color{#800F0F}\text{Jeff Fictionkin! Unfortunately, I'm not Double friendly.}$
 
 [Checkout My Nini!](https://github.com/NinaTheKiIIer)
 
+$\color{#800F0F}\text{I'm taken, so keep it friendly and mind my boundaries.}$
+
 
 
 $\color{#800F0F}\text{}$
