@@ -7,6 +7,8 @@
 
 $\color{#800F0F}\text{Github used for PonyTown!}$
 
+$\color{#800F0F}\text{Check my Strawpage b4 Interacting!}$
+
 </details>
 
 <img src="https://i.ibb.co/MDh2SbDb/image-1-1.png">
@@ -22,9 +24,7 @@ $\color{#800F0F}\text{Github used for PonyTown!}$
 
 <summary>$\color{#800F0F}\text{About}$</summary>
 
-$\color{#800F0F}\text{Jeff Fictionkin! Checkout !My Lovely Nini!}$
-
-$\color{#800F0F}\text{Check my Strawpage b4 Interacting!}$
+$\color{#800F0F}\text{Jeff Fictionkin!}$
 
 $\color{#800F0F}\text{}$
 
