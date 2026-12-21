@@ -30,6 +30,7 @@ $\color{#800F0F}\text{Jeff Fictionkin! Unfortunately, I'm not Double friendly.}$
 
 $\color{#800F0F}\text{I'm taken, so keep it friendly and mind my boundaries.}$
 
+$\color{#800F0F}\text{Thank u Nini 4 helping me make this! <33}$
 
 
 $\color{#800F0F}\text{}$
