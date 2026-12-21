@@ -9,6 +9,9 @@ $\color{#800F0F}\text{Github used for PonyTown!}$
 
 </details>
 
+<img src="https://i.ibb.co/MDh2SbDb/image-1-1.png">
+
+
 ***_<p align="center">![](https://komarev.com/ghpvc/?username=JeffTheKillsU&style=plastic&color=800F0F&abbreviated=true&label=People+Put+To+Sleep&?format=long&?labelColor=800F0F)_***
 
 <div align="center">
