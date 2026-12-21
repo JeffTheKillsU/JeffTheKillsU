@@ -26,6 +26,10 @@ $\color{#800F0F}\text{Check my Strawpage b4 Interacting!}$
 
 $\color{#800F0F}\text{Jeff Fictionkin!}$
 
+$\color{#800F0F}\text{[Checkout My Nini!](https://github.com/NinaTheKiIIer)}$
+
+
+
 $\color{#800F0F}\text{}$
 
 </details>
