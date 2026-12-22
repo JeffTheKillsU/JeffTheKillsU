@@ -7,7 +7,7 @@
 
 $\color{#800F0F}\text{Github used for PonyTown!}$
 
-$\color{#800F0F}\text{Check my Strawpage b4 Interacting!}$
+$\color{#800F0F}\text{Check my Strawpage b4 Interacting! (still a wip)}$
 
 </details>
 
